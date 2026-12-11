@@ -62,7 +62,7 @@ h1 span{display:block}
 .bouton:hover{background:var(--epinette-2)}
 .bouton.clair{background:transparent;color:var(--epinette)}
 .bouton.clair:hover{background:var(--epinette);color:#fff}
-.portrait{width:clamp(11rem,17vw,14.5rem);aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--givre);border:1px solid var(--trait);box-shadow:0 0 0 .6rem rgba(255,255,255,.55)}
+.portrait{width:clamp(12.5rem,21vw,18rem);aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--givre);border:1px solid var(--trait);box-shadow:0 0 0 .6rem rgba(255,255,255,.55)}
 .portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;mix-blend-mode:multiply;filter:saturate(.82)}
 @media (max-width:52rem){
   .ouverture .enveloppe{grid-template-columns:1fr}
